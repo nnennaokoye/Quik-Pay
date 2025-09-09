@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 async function main() {
-  console.log("Manual Contract Verification for Arbitrum Sepolia");
+  console.log("Manual Contract Verification for Somnia Shannon Testnet");
   console.log("Contract Address: 0xf2f944Dc08B2852C3Df1729d770B45C6163b6F52");
   
   // Read the contract source code
@@ -21,7 +21,7 @@ async function main() {
   console.log("=" .repeat(50));
   
   console.log("\n Manual Verification Instructions:");
-  console.log("1. Go to: https://sepolia.arbiscan.io/address/0xf2f944Dc08B2852C3Df1729d770B45C6163b6F52");
+  console.log("1. Go to: https://shannon-explorer.somnia.network/address/0xf2f944Dc08B2852C3Df1729d770B45C6163b6F52");
   console.log("2. Click 'Verify and Publish' button");
   console.log("3. Select 'Solidity (Single file)'");
   console.log("4. Enter the following details:");

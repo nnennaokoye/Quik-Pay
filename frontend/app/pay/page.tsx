@@ -423,7 +423,7 @@ export default function PayPage() {
                   </div>
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Network:</span>
-                    <span className="font-semibold">Arbitrum Sepolia</span>
+                    <span className="font-semibold">Somnia Shannon Testnet</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-muted-foreground">Gas Fees:</span>
@@ -658,7 +658,7 @@ export default function PayPage() {
                         )}
                         <div className="flex justify-between">
                           <span className="text-muted-foreground">Network:</span>
-                          <span className="font-semibold">Arbitrum Sepolia</span>
+                          <span className="font-semibold">Somnia Shannon Testnet</span>
                         </div>
                         <div className="flex justify-between">
                           <span className="text-muted-foreground">Gas Fees:</span>

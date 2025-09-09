@@ -18,7 +18,7 @@ const dmSans = DM_Sans({
 
 export const metadata: Metadata = {
   title: "QuikPay - Gasless Crypto Payments",
-  description: "Seamless crypto payments on Arbitrum Sepolia with gasless transactions",
+  description: "Seamless crypto payments on Somnia Shannon Testnet with gasless transactions",
   generator: "v0.app",
 }
 
