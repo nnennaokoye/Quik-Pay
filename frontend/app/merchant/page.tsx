@@ -65,7 +65,6 @@ export default function MerchantPage() {
     try {
       setLoadingHistory(true)
       const latest = await publicClient.getBlockNumber()
-      // Use extremely conservative block range for Somnia (max 100 blocks per query)
       const maxLookback = BigInt(1000)
       const maxBlockRange = BigInt(100)
       const startBlock = latest > maxLookback ? latest - maxLookback : BigInt(0)

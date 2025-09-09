@@ -38,7 +38,7 @@ module.exports = {
     },
   },
   etherscan: {
-    // New recommended config: single Etherscan (multichain) API key
+    
     apiKey: process.env.SOMNIA_API_KEY || "",
     customChains: [
       {
