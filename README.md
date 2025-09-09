@@ -32,7 +32,7 @@ Create and receive QR-based payments on Somnia Shannon Testnet with gasless ERCâ
 - Explorer: https://shannon-explorer.somnia.network
 - QuikPay: 0x9A2478962cC59f0A606D536937883cE5845eA400
 - Tokens:
-  USDC: 0x063Ac592F8cd80fa97c9D9B969C86afe611aB39B
+  USDC: 0x30FCcc617740BC7de7cA52bDfe69Efe32085E107
   USDT: 0x1B2ffe2Cf88A0749D858e4e6d0307C94EA862A28
   WETH: 0x8D285c197E92645C2fE5bBe50cE6DC5580914284
 
